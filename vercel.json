@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/projects/(.*)",
+      "destination": "/api/projects"
+    },
+    {
+      "source": "/api/socket",
+      "destination": "/api/socket"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Add files that should be ignored during deployment
+node_modules
+.env.local
+.env.development
+.DS_Store
+.git
